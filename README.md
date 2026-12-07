@@ -15,7 +15,23 @@
 
 **Languages & Frameworks**
 
-`React` `Next.js` `TypeScript` `JavaScript` `Tailwind` `Node.js` `Express.js` `MongoDB` `PostgreSQL` `Rest APIs`
+`Python` `JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Express.js` `Tailwind CSS` `Shadcn UI`
+
+**Databases & Backend**
+
+`MongoDB` `PostgreSQL` `Supabase` `REST APIs` `Socket.io` `JWT` `Passport.js` `Clerk`
+
+**Cloud & Developer Tools**
+
+`AWS` `Amazon S3` `AWS Lambda` `Git` `GitHub` `Vercel`
+
+**Additional Technologies**
+
+`Zustand` `Stripe` `Paystack` `UploadThing` `Sharp` `PWA`
+
+**Certifications**
+
+`AWS Certified Cloud Practitioner`
 
 
 ---
